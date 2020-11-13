@@ -1,5 +1,5 @@
-[[resources]]
+[[Resources|resources]]
 
-[[meeting minutes]]
+[[Meeting Minutes|meeting minutes]]
 
-[[team]]
+[[Team|team]]
